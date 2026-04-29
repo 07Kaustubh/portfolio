@@ -22,7 +22,7 @@ export function ContactForm() {
 
     // For now, use mailto fallback. Replace with Resend Server Action later.
     try {
-      const mailtoLink = `mailto:kaustubh.bhargava07@gmail.com?subject=Portfolio Contact from ${data.name}&body=${encodeURIComponent(data.message)}%0A%0AFrom: ${data.email}`;
+      const mailtoLink = `mailto:kaustubhbhargava0705@gmail.com?subject=Portfolio Contact from ${data.name}&body=${encodeURIComponent(data.message)}%0A%0AFrom: ${data.email}`;
       window.open(mailtoLink, "_blank");
       setStatus("sent");
       form.reset();

@@ -4,7 +4,7 @@ export const PERSONAL = {
   tagline: "I build production systems that track devices, evaluate LLMs, and ship real products.",
   description:
     "Software Developer at Zenithra Tech (MapMyIndia) building IoT manufacturing platforms, desktop debug tools, and LLM evaluation pipelines. B.Tech CSE graduate passionate about systems that work at scale.",
-  email: "kaustubh.bhargava07@gmail.com",
+  email: "kaustubhbhargava0705@gmail.com",
   github: "https://github.com/07Kaustubh",
   linkedin: "https://linkedin.com/in/kaustubh-bhargava-56b62b258",
   location: "India",
