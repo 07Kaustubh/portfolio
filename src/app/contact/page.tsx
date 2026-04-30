@@ -48,6 +48,7 @@ export default function ContactPage() {
                 <Link
                   href={PERSONAL.github}
                   target="_blank"
+                  rel="noopener noreferrer"
                   className="flex items-center gap-3 text-sm text-muted-foreground hover:text-foreground transition-colors"
                 >
                   <GithubIcon className="h-5 w-5" />
@@ -56,6 +57,7 @@ export default function ContactPage() {
                 <Link
                   href={PERSONAL.linkedin}
                   target="_blank"
+                  rel="noopener noreferrer"
                   className="flex items-center gap-3 text-sm text-muted-foreground hover:text-foreground transition-colors"
                 >
                   <LinkedinIcon className="h-5 w-5" />

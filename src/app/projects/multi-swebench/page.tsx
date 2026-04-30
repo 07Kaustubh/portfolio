@@ -8,7 +8,7 @@ import { ArrowLeft, GithubIcon, ExternalLink } from "@/components/icons";
 import Link from "next/link";
 import type { Metadata } from "next";
 
-const project = FEATURED_PROJECTS[0];
+const project = FEATURED_PROJECTS.find(p => p.slug === "multi-swebench")!;
 
 export const metadata: Metadata = {
   title: project.title,

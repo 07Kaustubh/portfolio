@@ -8,7 +8,7 @@ import { ArrowLeft, Lock } from "@/components/icons";
 import Link from "next/link";
 import type { Metadata } from "next";
 
-const project = FEATURED_PROJECTS[2];
+const project = FEATURED_PROJECTS.find(p => p.slug === "zentrack-debug")!;
 
 export const metadata: Metadata = {
   title: project.title,

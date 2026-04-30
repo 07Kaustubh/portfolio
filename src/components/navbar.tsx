@@ -55,6 +55,7 @@ export function Navbar() {
             onClick={() => setMobileOpen(!mobileOpen)}
             className="rounded-lg p-2 hover:bg-muted transition-colors"
             aria-label="Toggle menu"
+            aria-expanded={mobileOpen}
           >
             {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>

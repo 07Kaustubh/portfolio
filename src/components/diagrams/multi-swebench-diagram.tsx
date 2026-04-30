@@ -5,6 +5,8 @@ export function MultiSWEBenchDiagram({ className }: { className?: string }) {
       className={className}
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
+      role="img"
+      aria-label="Multi-SWE-Bench LLM evaluation pipeline architecture diagram showing 4 stages: Data Ingestion, Docker Build, LLM Inference, and Evaluation"
     >
       {/* Background grid pattern */}
       <defs>

@@ -5,6 +5,8 @@ export function TCUEOLDiagram({ className }: { className?: string }) {
       className={className}
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
+      role="img"
+      aria-label="Production management platform architecture diagram showing React client, Flask API layer with Blueprints, and MongoDB database layer with per-device architecture"
     >
       <defs>
         <pattern id="tcu-grid" width="20" height="20" patternUnits="userSpaceOnUse">

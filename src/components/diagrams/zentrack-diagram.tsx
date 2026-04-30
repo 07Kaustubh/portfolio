@@ -5,6 +5,8 @@ export function ZentrackDiagram({ className }: { className?: string }) {
       className={className}
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
+      role="img"
+      aria-label="IoT device configuration tool architecture diagram showing modular layers: UI factories, services, config, and transport abstraction for Serial, USB, BLE, and TCP"
     >
       <defs>
         <pattern id="zen-grid" width="20" height="20" patternUnits="userSpaceOnUse">

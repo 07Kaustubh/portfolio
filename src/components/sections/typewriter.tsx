@@ -39,13 +39,16 @@ export function TypeWriter() {
   }, [charIndex, isDeleting, roleIndex]);
 
   return (
-    <span className="text-accent">
-      {roles[roleIndex].slice(0, charIndex)}
-      <motion.span
-        animate={{ opacity: [1, 0] }}
-        transition={{ duration: 0.5, repeat: Infinity, repeatType: "reverse" }}
-        className="inline-block w-[3px] h-[1em] bg-accent ml-0.5 align-middle"
-      />
-    </span>
+    <>
+      <span className="text-accent" aria-hidden="true">
+        {roles[roleIndex].slice(0, charIndex)}
+        <motion.span
+          animate={{ opacity: [1, 0] }}
+          transition={{ duration: 0.5, repeat: Infinity, repeatType: "reverse" }}
+          className="inline-block w-[3px] h-[1em] bg-accent ml-0.5 align-middle"
+        />
+      </span>
+      <span className="sr-only">Production Systems, IoT Platforms, LLM Evaluation Tools, Full-Stack Web Apps, and Desktop Debug Tools</span>
+    </>
   );
 }
